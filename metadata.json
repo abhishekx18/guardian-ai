@@ -1,0 +1,6 @@
+{
+  "name": "Guardian AI",
+  "description": "Voice-activated emergency assistant and safety dispatcher featuring real-time location streaming, smart AI triage, and first aid guidance.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
