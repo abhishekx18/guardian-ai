@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Guardian AI
 
-# Run and deploy your AI Studio app
+Guardian AI is an AI-powered emergency safety assistant designed to help users during dangerous situations.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/7b115685-bf56-4fe8-bc4c-49a40f54d7d0
+- SOS emergency interface
+- Guardian Mode
+- Emergency workflow visualization
+- Multilingual support concept
+- Voice assistant architecture
+- Safety-first UI design
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React
+- TypeScript
+- Vite
+- Node.js
 
+## Future Improvements
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Gemini AI integration
+- Voice recognition
+- Live location tracking
+- Emergency contact alerts
+
+## Author
+
+Abhishek
