@@ -27,4 +27,4 @@ Guardian AI is an AI-powered emergency safety assistant designed to help users d
 
 ## Author
 
-Abhishek
+Abhishek T K
